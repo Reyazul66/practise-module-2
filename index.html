@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Meal Search</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Search Your Meal</h1>
+  <input type="text" id="search-input" placeholder="Enter meal name..." />
+  <button onclick="searchMeal()">Search</button>
+
+  <p id="message" style="color: red;"></p>
+  <div id="meal-container"></div>
+
+  <!-- Modal -->
+  <div id="modal">
+    <div id="modal-content">
+      <span id="close-btn" onclick="closeModal()">X</span>
+      <div id="meal-details"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
